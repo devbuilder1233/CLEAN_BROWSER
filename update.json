@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "2.1",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.1.apk.b64",
-  "notes": "New home like your screenshot: Privacy Stats (real lifetime blocked count, est. data/time saved, eye hide/show), aurora gradient background (daily colours), rounded search bar with shield + Clean AI sparkle, bottom bar home/bookmarks/search/tabs/menu. Back: top arrow or edge swipe. Settings: stats on/off, background style, reset stats. Accounts/sign-in/AI/player unchanged.",
-  "sha256": "90a5947ee44c188da32e3406b183a972ff86c93a4a80dc6162e8fcea390030a3"
+  "versionCode": 14,
+  "versionName": "2.2",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.2.apk.b64",
+  "notes": "Proper Google sign-in: native system account picker, one tap, profile photo on home/menu/account, switch Google account, sign out and disconnect. No Client ID to paste. Browser sign-in kept as fallback. Note: app is now about 2.2 MB because it includes Google Play services sign-in libraries.",
+  "sha256": "b3087ac7d08795eca26511bf21193e7072032e58ee998c2ff59a5f6f05c5112c"
 }
