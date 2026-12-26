@@ -1,0 +1,7 @@
+{
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v1.5.apk.b64",
+  "notes": "Auto-update hosting is live: future updates arrive in-app. Includes Clean Search relevance fix (web results first, APKPure direct).",
+  "sha256": "d991139b41a2dbf806dd6d112fb5974fc6473292b9fb2666375e30c1652a67f1"
+}
