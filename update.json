@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v1.6.apk.b64",
-  "notes": "Sign up / sign in with local accounts (bookmarks, history, tabs & settings per account), reader mode, text size, fullscreen video, offline error pages, save image, default-browser prompt.",
-  "sha256": "7ec80dd6c490b554b637287cf32a1c151b4c2f2597409bc77237b62a489beb80"
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v1.7.apk.b64",
+  "notes": "Truly automatic updates: checks every launch (no stale cache), downloads and verifies in the background, then asks one tap to install. Includes sign-up accounts and reader mode.",
+  "sha256": "660d28ee53b03c202c1c5243fcf681094da05a9b985bc4f4d74db662f1a8f026"
 }
