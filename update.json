@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v1.5.apk.b64",
-  "notes": "Auto-update hosting is live: future updates arrive in-app. Includes Clean Search relevance fix (web results first, APKPure direct).",
-  "sha256": "d991139b41a2dbf806dd6d112fb5974fc6473292b9fb2666375e30c1652a67f1"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v1.6.apk.b64",
+  "notes": "Sign up / sign in with local accounts (bookmarks, history, tabs & settings per account), reader mode, text size, fullscreen video, offline error pages, save image, default-browser prompt.",
+  "sha256": "7ec80dd6c490b554b637287cf32a1c151b4c2f2597409bc77237b62a489beb80"
 }
