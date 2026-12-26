@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.9.1",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v1.9.1.apk.b64",
-  "notes": "Bug fix: Speed Dial home screen now renders natively (fixes black/empty home screen on some phones). Opera-style UI, ad blocker, Clean Search, Clean AI, Google/GitHub sign-in unchanged.",
-  "sha256": "5d2f379e57292b6c3d66596145b385ead8b60cb741f364197c073ed8358dc241"
+  "versionCode": 12,
+  "versionName": "2.0",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.0.apk.b64",
+  "notes": "Smarter Clean AI (follow-ups, deeper sources, shorter/longer, summarize page), smart search bar (AI row, paste & go, calculator, engine switcher), YouTube Clean Player (official embed + SponsorBlock; in-stream ads may still show), Clean Player overlay with gestures/PiP/resume. Accounts and sign-in unchanged.",
+  "sha256": "e2444ce3683b3059a7a3347ce74d6cb03c0d739fd00406793c3b5989a2277f6a"
 }
