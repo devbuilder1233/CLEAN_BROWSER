@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "2.2",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.2.apk.b64",
-  "notes": "Proper Google sign-in: native system account picker, one tap, profile photo on home/menu/account, switch Google account, sign out and disconnect. No Client ID to paste. Browser sign-in kept as fallback. Note: app is now about 2.2 MB because it includes Google Play services sign-in libraries.",
-  "sha256": "b3087ac7d08795eca26511bf21193e7072032e58ee998c2ff59a5f6f05c5112c"
+  "versionCode": 15,
+  "versionName": "2.3",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.3.apk.b64",
+  "notes": "GitHub login removed (existing GitHub profile kept as a local profile, data preserved). Clean AI is now a REAL AI model: built-in free AI with no key (OVHcloud/Pollinations/LLM7), streaming answers, markdown + code, Auto/Search/Chat modes with web sources and citations, summarize/explain/translate page text. Optional: add your own free Gemini key in Settings > Clean AI for a stronger model and higher limits. Questions are sent to the AI provider that answers.",
+  "sha256": "bce20af7543e598e72f98963bd2c62005ccd0ac1145fc2a491887edabeba93c8"
 }
