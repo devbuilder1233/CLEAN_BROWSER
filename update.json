@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "2.3",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.3.apk.b64",
-  "notes": "GitHub login removed (existing GitHub profile kept as a local profile, data preserved). Clean AI is now a REAL AI model: built-in free AI with no key (OVHcloud/Pollinations/LLM7), streaming answers, markdown + code, Auto/Search/Chat modes with web sources and citations, summarize/explain/translate page text. Optional: add your own free Gemini key in Settings > Clean AI for a stronger model and higher limits. Questions are sent to the AI provider that answers.",
-  "sha256": "bce20af7543e598e72f98963bd2c62005ccd0ac1145fc2a491887edabeba93c8"
+  "versionCode": 16,
+  "versionName": "2.4",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.4.apk.b64",
+  "notes": "Crash fix: app now opens even without Google Play services (Google sign-in loads lazily, browser sign-in fallback), safe mode + Settings > Diagnostics crash log. Faster startup, smoother scrolling, low-RAM cache trimming. Much better search results: intent-aware ranking, Pakistan region boost, freshness for news/scores/rates, authority sites first, spam removed, real favicons, dates, People also ask, Load more.",
+  "sha256": "f30c0e725ee95d2d5b5eb82132333ed35b7c2d1a9b88376629bc828049616c2e"
 }
