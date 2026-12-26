@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "2.0",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.0.apk.b64",
-  "notes": "Smarter Clean AI (follow-ups, deeper sources, shorter/longer, summarize page), smart search bar (AI row, paste & go, calculator, engine switcher), YouTube Clean Player (official embed + SponsorBlock; in-stream ads may still show), Clean Player overlay with gestures/PiP/resume. Accounts and sign-in unchanged.",
-  "sha256": "e2444ce3683b3059a7a3347ce74d6cb03c0d739fd00406793c3b5989a2277f6a"
+  "versionCode": 13,
+  "versionName": "2.1",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.1.apk.b64",
+  "notes": "New home like your screenshot: Privacy Stats (real lifetime blocked count, est. data/time saved, eye hide/show), aurora gradient background (daily colours), rounded search bar with shield + Clean AI sparkle, bottom bar home/bookmarks/search/tabs/menu. Back: top arrow or edge swipe. Settings: stats on/off, background style, reset stats. Accounts/sign-in/AI/player unchanged.",
+  "sha256": "90a5947ee44c188da32e3406b183a972ff86c93a4a80dc6162e8fcea390030a3"
 }
