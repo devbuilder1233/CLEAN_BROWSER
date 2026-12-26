@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v1.7.apk.b64",
-  "notes": "Truly automatic updates: checks every launch (no stale cache), downloads and verifies in the background, then asks one tap to install. Includes sign-up accounts and reader mode.",
-  "sha256": "660d28ee53b03c202c1c5243fcf681094da05a9b985bc4f4d74db662f1a8f026"
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v1.8.apk.b64",
+  "notes": "Continue with Google and Continue with GitHub sign-in (one-time Client ID setup in Settings > Account; no passwords or secrets stored), plus existing local accounts.",
+  "sha256": "fce0dced085c0cf514ddf0de90b30e5208adfd0f5f6797b7d76f04c7dbc92cee"
 }
