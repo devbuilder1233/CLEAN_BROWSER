@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v1.8.apk.b64",
-  "notes": "Continue with Google and Continue with GitHub sign-in (one-time Client ID setup in Settings > Account; no passwords or secrets stored), plus existing local accounts.",
-  "sha256": "fce0dced085c0cf514ddf0de90b30e5208adfd0f5f6797b7d76f04c7dbc92cee"
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v1.9.apk.b64",
+  "notes": "New Opera-style bottom navigation + Speed Dial with red accent, stronger ad blocker (703 hosts, per-site allowlist, shield stats), upgraded Clean Search (filters, spell-check, related searches, Wikidata), and Clean AI mode: answers with sources, follow-ups, copy/share. Google/GitHub sign-in and accounts unchanged.",
+  "sha256": "5ead4c62ab60d072b20598a66eeaf88c92de8f9e9423f6305777a6505af0bf9a"
 }
