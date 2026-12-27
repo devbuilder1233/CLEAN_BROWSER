@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "2.9",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.9.apk.b64",
-  "notes": "Fully upgraded Downloader and Clean AI. Downloader: own segmented multi-connection engine (1-8 threads), pause/resume even after app closes, queue, Wi-Fi only, speed limit, progress notifications, native Downloads screen with speed/ETA/filters, paste-link download, download media on page, SHA-256 checksum, files save to Downloads/CleanBrowser. Clean AI: faster hedged free providers (fastest answers first), provider status, modes (Auto/Search/Chat/Code/Write/Study), answer length, multiple saved chats with search/rename, voice input, listen to answers, attach image (with Gemini key) or text file, edit question, translate page. Safe WebView defaults kept. YouTube videos still cannot be downloaded.",
-  "sha256": "8ede9af3d646dd41fee4c1ea122dda9c4c2c6d9c5d3f39d9a11fb0f49378de4a"
+  "versionCode": 22,
+  "versionName": "3.0",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v3.0.apk.b64",
+  "notes": "Cleaner, more advanced UI: new design system (clean dark/light surfaces, 20dp cards, teal accent), floating rounded bottom navigation pill, cleaner omnibox, hide bars on scroll, home AI quick-action chips + Continue browsing, compact Privacy Stats, Theme picker (Dark/Light/Amoled), accent colours (Teal/Blue/Purple/Orange/Red), density, floating bar / hide-on-scroll / animations toggles in Settings > Appearance. All v2.9 downloader + Clean AI features and safe WebView defaults kept.",
+  "sha256": "6475d34073c637938eb0376168e65cd53e4d975df4b1122e37d5f77e4613491c"
 }
