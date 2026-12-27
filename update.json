@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "2.8",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.8.apk.b64",
-  "notes": "Native app feel: splash screen, drawn vector icons (no emoji), bottom navigation with labels and selected pill, ripple + haptics everywhere, screen transitions, greeting home with elevated cards and long-press tile menu, native menu/settings/list icons, tab snapshots, snackbar messages, adaptive icon and long-press app shortcuts (Search, Clean AI, Incognito, YouTube). Safe WebView defaults from v2.7 kept.",
-  "sha256": "5e201b6e8591a999f79ffac5ef7f2cdc3c18319aa99fd2bd6a39094a16dbdcc2"
+  "versionCode": 21,
+  "versionName": "2.9",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.9.apk.b64",
+  "notes": "Fully upgraded Downloader and Clean AI. Downloader: own segmented multi-connection engine (1-8 threads), pause/resume even after app closes, queue, Wi-Fi only, speed limit, progress notifications, native Downloads screen with speed/ETA/filters, paste-link download, download media on page, SHA-256 checksum, files save to Downloads/CleanBrowser. Clean AI: faster hedged free providers (fastest answers first), provider status, modes (Auto/Search/Chat/Code/Write/Study), answer length, multiple saved chats with search/rename, voice input, listen to answers, attach image (with Gemini key) or text file, edit question, translate page. Safe WebView defaults kept. YouTube videos still cannot be downloaded.",
+  "sha256": "8ede9af3d646dd41fee4c1ea122dda9c4c2c6d9c5d3f39d9a11fb0f49378de4a"
 }
