@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "2.4",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.4.apk.b64",
-  "notes": "Crash fix: app now opens even without Google Play services (Google sign-in loads lazily, browser sign-in fallback), safe mode + Settings > Diagnostics crash log. Faster startup, smoother scrolling, low-RAM cache trimming. Much better search results: intent-aware ranking, Pakistan region boost, freshness for news/scores/rates, authority sites first, spam removed, real favicons, dates, People also ask, Load more.",
-  "sha256": "f30c0e725ee95d2d5b5eb82132333ed35b7c2d1a9b88376629bc828049616c2e"
+  "versionCode": 17,
+  "versionName": "2.5",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.5.apk.b64",
+  "notes": "YouTube fix: m.youtube.com no longer loads as a black page. YouTube/Google compatibility mode (no force-dark over their own dark theme, third-party cookies allowed for consent/sign-in, essential YouTube/Google hosts never blocked, modernised browser identity, no cosmetic/player injection into YouTube), rendering fix for Huawei GPUs, and a blank-page detector that auto-retries once then offers Reload / Clean Player / Desktop.",
+  "sha256": "1eb99f639d8f945f33ad39a2b78d7327f803d56b439a7160a26651143c4011bb"
 }
