@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "2.6",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.6.apk.b64",
-  "notes": "Emergency fix: all websites loaded black. Web force-dark and aggressive ad rules are now OFF by default (opt-in in Settings), stock browser identity, white page background, blocker never touches first-party requests, page injections delayed until after paint, player overlay only when a video plays. Settings > Diagnostics has test pages and load-error log.",
-  "sha256": "03f562b30066208ad5a7ca58b121ec5a8bb9395ed25f0b53498f64157e127904"
+  "versionCode": 19,
+  "versionName": "2.7",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.7.apk.b64",
+  "notes": "Crash fix: app exited after tapping a site / shortly after launch. WebView renderer crashes no longer kill the app, no silent Google refresh on launch, updater delayed and guarded, settings reads are type-safe, home works even if WebView is broken, safe-mode banner with Diagnostics and Reset settings.",
+  "sha256": "e81e2c1a4537b0c59999559ba3f9e80828598bd5ac586f6057b3410753cea112"
 }
