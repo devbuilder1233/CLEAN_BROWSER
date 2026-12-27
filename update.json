@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "2.7",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.7.apk.b64",
-  "notes": "Crash fix: app exited after tapping a site / shortly after launch. WebView renderer crashes no longer kill the app, no silent Google refresh on launch, updater delayed and guarded, settings reads are type-safe, home works even if WebView is broken, safe-mode banner with Diagnostics and Reset settings.",
-  "sha256": "e81e2c1a4537b0c59999559ba3f9e80828598bd5ac586f6057b3410753cea112"
+  "versionCode": 20,
+  "versionName": "2.8",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.8.apk.b64",
+  "notes": "Native app feel: splash screen, drawn vector icons (no emoji), bottom navigation with labels and selected pill, ripple + haptics everywhere, screen transitions, greeting home with elevated cards and long-press tile menu, native menu/settings/list icons, tab snapshots, snackbar messages, adaptive icon and long-press app shortcuts (Search, Clean AI, Incognito, YouTube). Safe WebView defaults from v2.7 kept.",
+  "sha256": "5e201b6e8591a999f79ffac5ef7f2cdc3c18319aa99fd2bd6a39094a16dbdcc2"
 }
