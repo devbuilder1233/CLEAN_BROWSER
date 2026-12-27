@@ -1,16 +1,16 @@
 {
-  "version": "2.0.0",
-  "notes": "Clean Browser Proper 2.0: Clean Search, real Clean AI, Google popup login, auto-update, full browser features.",
+  "version": "2.0.1",
+  "notes": "Clean Browser 2.0.1: Clean AI panel layout fixed (dark chat/mode selectors, tidy toolbar, proper input + Send), sidebar/settings/downloads layout fixes.",
   "noAdmin": {
     "name": "CleanBrowser-Proper-NoAdmin-Windows.zip.b64",
     "url": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-Proper-NoAdmin-Windows.zip.b64",
-    "sha256": "51ce1dafc03bba58a96e7271d95e1ee3cbef6523d52ecedb6453644e5aa9ff88",
-    "size": 66554955
+    "sha256": "b9a632c9f9da74a8e26104f9ce0fd98a3b3e68529ab61688240982ae15275c74",
+    "size": 66548278
   },
   "lite": {
     "name": "CleanBrowser-Proper-Lite-Windows.zip.b64",
     "url": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-Proper-Lite-Windows.zip.b64",
-    "sha256": "67b641876e82efb1db56d3839cc7439f116b1f2753d1ad10a38ad7749fc10cbf",
-    "size": 531668
+    "sha256": "05b90c503feed702ec4957460702ae0194cde28373735f0be3c125fd5c214860",
+    "size": 534962
   }
 }
