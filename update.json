@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.5",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.5.apk.b64",
-  "notes": "YouTube fix: m.youtube.com no longer loads as a black page. YouTube/Google compatibility mode (no force-dark over their own dark theme, third-party cookies allowed for consent/sign-in, essential YouTube/Google hosts never blocked, modernised browser identity, no cosmetic/player injection into YouTube), rendering fix for Huawei GPUs, and a blank-page detector that auto-retries once then offers Reload / Clean Player / Desktop.",
-  "sha256": "1eb99f639d8f945f33ad39a2b78d7327f803d56b439a7160a26651143c4011bb"
+  "versionCode": 18,
+  "versionName": "2.6",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v2.6.apk.b64",
+  "notes": "Emergency fix: all websites loaded black. Web force-dark and aggressive ad rules are now OFF by default (opt-in in Settings), stock browser identity, white page background, blocker never touches first-party requests, page injections delayed until after paint, player overlay only when a video plays. Settings > Diagnostics has test pages and load-error log.",
+  "sha256": "03f562b30066208ad5a7ca58b121ec5a8bb9395ed25f0b53498f64157e127904"
 }
