@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "3.3",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v3.3.apk.b64",
-  "notes": "New AI Mode: ask anything, AI overview with real web source cards, follow-up questions with context, recent AI Mode questions. Entry on home, search bar sparkle, search filter and menu. Clean AI chat, v3.2 scroll fix and safe WebView defaults kept.",
-  "sha256": "137536f11689a06ec948d5cf80df31cc176efd5a8ac39a06db33da0737061ed6"
+  "versionCode": 26,
+  "versionName": "3.4",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v3.4.apk.b64",
+  "notes": "Fix: installing a downloaded APK from Downloads no longer hangs on a black screen. APKs are staged with the correct installer type, unknown-apps permission is guided, and corrupt files show a clear error. AI Mode and scroll fix kept.",
+  "sha256": "cd864cccdeee380c2bc891d81912aab15b68ebe0ce5664ea144f6ff85f693798"
 }
