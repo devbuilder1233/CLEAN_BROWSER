@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "3.1",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v3.1.apk.b64",
-  "notes": "Faster home/tab switching, smoother scrolling, cleaner native polish with version on home, ad blocker refreshed to 765 hosts with essential hosts protected, Clean AI faster to answer with clearer retry, downloader clearer progress/speed/ETA and bigger touch buttons. All v3.0 features and safe WebView defaults kept.",
-  "sha256": "ebc0626bc892dfd85b9964f2dddff33fa81af441d63541df0f1ab68cb75ac79e"
+  "versionCode": 24,
+  "versionName": "3.2",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v3.2.apk.b64",
+  "notes": "Fix page jumping/repeating while scrolling (bars no longer resize the web page viewport; hide-bars off by default), cosmetic ad-hiding no longer changes page padding/overflow. All v3.1 features and safe WebView defaults kept.",
+  "sha256": "d3d318dbba03e0a74a043e52290408500383f49ae21220b7c3a77c9e8c098200"
 }
