@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "3.0",
-  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v3.0.apk.b64",
-  "notes": "Cleaner, more advanced UI: new design system (clean dark/light surfaces, 20dp cards, teal accent), floating rounded bottom navigation pill, cleaner omnibox, hide bars on scroll, home AI quick-action chips + Continue browsing, compact Privacy Stats, Theme picker (Dark/Light/Amoled), accent colours (Teal/Blue/Purple/Orange/Red), density, floating bar / hide-on-scroll / animations toggles in Settings > Appearance. All v2.9 downloader + Clean AI features and safe WebView defaults kept.",
-  "sha256": "6475d34073c637938eb0376168e65cd53e4d975df4b1122e37d5f77e4613491c"
+  "versionCode": 23,
+  "versionName": "3.1",
+  "apkUrl": "https://raw.githubusercontent.com/devbuilder1233/CLEAN_BROWSER/main/CleanBrowser-v3.1.apk.b64",
+  "notes": "Faster home/tab switching, smoother scrolling, cleaner native polish with version on home, ad blocker refreshed to 765 hosts with essential hosts protected, Clean AI faster to answer with clearer retry, downloader clearer progress/speed/ETA and bigger touch buttons. All v3.0 features and safe WebView defaults kept.",
+  "sha256": "ebc0626bc892dfd85b9964f2dddff33fa81af441d63541df0f1ab68cb75ac79e"
 }
